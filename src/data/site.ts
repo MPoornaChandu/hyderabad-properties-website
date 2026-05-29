@@ -373,7 +373,7 @@ export const faqs = [
   {
     question: "Are the listed properties verified?",
     answer:
-      "The prototype showcases curated mock listings. In production, listed properties should be verified before publishing.",
+      "Listed property details are curated for buyer guidance and should be verified before any booking or final decision.",
   },
   {
     question: "Do you help with loan and documentation support?",

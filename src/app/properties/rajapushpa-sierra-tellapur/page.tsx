@@ -88,7 +88,7 @@ export default function RajapushpaSierraPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
             title="Project Overview"
-            description="Rajapushpa Sierra is presented in this prototype as a premium Tellapur high-rise option for families and investors evaluating modern apartment communities."
+            description="Rajapushpa Sierra is presented as a premium Tellapur high-rise option for families and investors evaluating modern apartment communities."
           />
           <div className="grid gap-8 lg:grid-cols-2">
             <div>

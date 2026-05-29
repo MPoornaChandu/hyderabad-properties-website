@@ -4,7 +4,7 @@ import { testimonials } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Testimonials",
-  description: "Placeholder client testimonials for Hyderabad Properties Consultant frontend prototype.",
+  description: "Client testimonials for Hyderabad Properties Consultant.",
 };
 
 export default function TestimonialsPage() {

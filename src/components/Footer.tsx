@@ -66,7 +66,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10 px-4 py-5 text-center text-xs text-[#bcccdc]">
-        © 2026 {brand.name}. Frontend prototype for real estate lead generation.
+        © 2026 {brand.name}. Premium real estate consultation for Hyderabad property buyers.
       </div>
     </footer>
   );

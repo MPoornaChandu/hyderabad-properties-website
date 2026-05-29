@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/LegalPage";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
-  description: "Terms and Conditions for Hyderabad Properties Consultant frontend prototype.",
+  description: "Terms and Conditions for Hyderabad Properties Consultant.",
 };
 
 export default function TermsPage() {
@@ -14,7 +14,7 @@ export default function TermsPage() {
       sections={[
         {
           heading: "Website Use",
-          body: "This website is a frontend prototype for a real estate consulting business. Property information, prices, availability, images, and descriptions are indicative and should be verified before any decision.",
+          body: "This website provides real estate consulting information for property buyers, renters, sellers, and investors. Property information, prices, availability, images, and descriptions are indicative and should be verified before any decision.",
         },
         {
           heading: "Consulting Scope",
