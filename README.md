@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hyderabad Properties Consultant — Real Estate Website
 
-## Getting Started
+A modern, responsive real estate website for a Hyderabad property consultant. It showcases premium listings, popular locations and consulting services, and captures buyer enquiries through a lead form and WhatsApp.
 
-First, run the development server:
+**Live Demo:** https://hyderabad-properties-website.vercel.app/
+
+## Key Features
+
+- Hero section with property search filters (dropdowns for location, type, budget and more)
+- Featured property listings (2 BHK and 3 BHK apartments in Tellapur, Kokapet and Neopolis)
+- Popular locations section for Hyderabad's growth corridors
+- Services: buying, selling, rentals, luxury apartment consultation, investment guidance and site visit coordination
+- "How It Works" flow: share requirement → get curated options → schedule site visits → finalize with expert guidance
+- Testimonials and trust section
+- Lead capture form (name, phone, email, preferred location, intent, budget and requirements)
+- WhatsApp contact links for instant enquiries
+- Fully responsive layout for mobile, tablet and desktop
+
+## Tech Stack
+
+- Next.js 16 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS v4
+- Lucide React icons
+- Vercel (deployment)
+
+## Local Setup
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build   # production build
+npm run start   # run the production build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Status
 
-## Learn More
+Portfolio / client-style project, deployed on Vercel.
 
-To learn more about Next.js, take a look at the following resources:
+## Future Improvements
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Property detail pages with image galleries
+- Admin panel to add and edit listings
+- Database-backed listings and enquiries
+- Map view for locations
+- Email/WhatsApp notifications for new leads
